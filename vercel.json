@@ -1,8 +1,7 @@
 {
-  "buildCommand": "pnpm --filter @workspace/quiz-tokutei run build",
-  "outputDirectory": "artifacts/quiz-tokutei/dist/public",
+  "buildCommand": "pnpm --filter @workspace/quiz-tokutei run build && cp -r artifacts/quiz-tokutei/dist/public ./public",
+  "outputDirectory": "public",
   "installCommand": "pnpm install --frozen-lockfile",
-  "framework": null,
   "env": {
     "BASE_PATH": "/"
   }
