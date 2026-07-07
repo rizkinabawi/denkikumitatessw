@@ -234,6 +234,16 @@ export default function QuizPage() {
             )}
           </CardHeader>
 
+          {currentQuestion.imagePath && (
+            <div className="px-6 pb-2">
+              <img
+                src={`${import.meta.env.BASE_URL}${currentQuestion.imagePath}`}
+                alt="Gambar soal"
+                className="mx-auto max-h-80 w-auto rounded-xl border border-border shadow-sm object-contain bg-white"
+              />
+            </div>
+          )}
+
           <CardContent className="space-y-3 pt-4">
             <div className="grid grid-cols-1 gap-3">
               {currentQuestion.options.map(opt => {

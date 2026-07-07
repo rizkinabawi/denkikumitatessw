@@ -11,6 +11,7 @@ export interface Question {
   section: "gakka" | "jitsugi";
   questionJa: string;
   questionNote?: string; // extra note or context in JP
+  imagePath?: string;   // optional image from PDF (path relative to public/)
   correctAnswer: string;
   options: Option[];
   explanationJa: string;
@@ -43,6 +44,7 @@ export const questions: Question[] = [
     section: "gakka",
     questionJa:
       "日本産業規格（ＪＩＳ）に定められた下の図記号は、「天井に注意」のマークである。",
+    imagePath: "images/q02_symbol.png",
     correctAnswer: "A",
     options: [
       { key: "A", text: "正しい (Benar)" },
@@ -76,6 +78,7 @@ export const questions: Question[] = [
     type: "true-false",
     section: "gakka",
     questionJa: "下の図は、度数分布図（ヒストグラム）である。",
+    imagePath: "images/q04_chart.png",
     correctAnswer: "B",
     options: [
       { key: "A", text: "正しい (Benar)" },
@@ -161,6 +164,7 @@ export const questions: Question[] = [
     section: "gakka",
     questionJa:
       "日本産業規格（ＪＩＳ）に定められた下の図記号は、「禁煙」のマークである。",
+    imagePath: "images/q09_symbol.png",
     correctAnswer: "B",
     options: [
       { key: "A", text: "正しい (Benar)" },
@@ -233,6 +237,7 @@ export const questions: Question[] = [
     section: "gakka",
     questionJa:
       "日本産業規格（ＪＩＳ）によれば、下の図は、広域避難場所であることを表す。",
+    imagePath: "images/q13_symbol.png",
     correctAnswer: "A",
     options: [
       { key: "A", text: "正しい (Benar)" },
@@ -269,6 +274,7 @@ export const questions: Question[] = [
     section: "gakka",
     questionJa:
       "下の図のように磁界中に導線を置き、電流を流すと、導線には矢印の方向の電磁力が生じる。",
+    imagePath: "images/q15_diagram.png",
     correctAnswer: "A",
     options: [
       { key: "A", text: "正しい (Benar)" },
@@ -304,6 +310,7 @@ export const questions: Question[] = [
     type: "true-false",
     section: "gakka",
     questionJa: "角度寸法の寸法値は、下の図のように表す。",
+    imagePath: "images/q17_drawing.png",
     correctAnswer: "B",
     options: [
       { key: "A", text: "正しい (Benar)" },
@@ -534,6 +541,7 @@ export const questions: Question[] = [
     section: "gakka",
     questionJa:
       "日本産業規格（ＪＩＳ）によれば、下の図の場合、黒色の箱の上に置ける同じ箱の数は１段である。",
+    imagePath: "images/q30_symbol.png",
     correctAnswer: "B",
     options: [
       { key: "A", text: "正しい (Benar)" },
@@ -614,6 +622,7 @@ export const questions: Question[] = [
     section: "jitsugi",
     questionJa:
       "ＬＥＤ（発光ダイオード）を点灯させる回路図として正しいものを、選択肢Ａ～Ｄの中から一つ選びなさい。",
+    imagePath: "images/q34_circuits.png",
     correctAnswer: "C",
     options: [
       { key: "A", text: "LED dengan katoda di + dan anoda di −, dengan resistor (Polaritas terbalik, LED tidak menyala)" },
@@ -634,6 +643,7 @@ export const questions: Question[] = [
     section: "jitsugi",
     questionJa:
       "下に示す電気用図記号は何か。正しい組み合わせを、選択肢Ａ～Ｄの中から一つ選びなさい。",
+    imagePath: "images/q35_symbols.png",
     correctAnswer: "A",
     options: [
       { key: "A", text: "リミットスイッチ a接点 / リミットスイッチ b接点 / 電磁接触器 a接点 / 電磁接触器 b接点\n(Limit switch a-contact / Limit switch b-contact / Magnetic contactor a-contact / Magnetic contactor b-contact)" },
@@ -654,6 +664,7 @@ export const questions: Question[] = [
     section: "jitsugi",
     questionJa:
       "下の写真のマイクロメータの読み値として正しいものを、選択肢Ａ～Ｄの中から一つ選びなさい。",
+    imagePath: "images/q36_micrometer.png",
     correctAnswer: "A",
     options: [
       { key: "A", text: "8.94 mm ✓" },
@@ -674,6 +685,7 @@ export const questions: Question[] = [
     section: "jitsugi",
     questionJa:
       "下の写真の電気部品の名称は何か。正しい組み合わせを、選択肢Ａ～Ｄの中から一つ選びなさい。（①リレー、②電磁開閉器、③リミットスイッチ）",
+    imagePath: "images/q37_components.png",
     correctAnswer: "A",
     options: [
       { key: "A", text: "①リレー (Relay) / ②電磁開閉器 (Magnetic contactor/switch) / ③リミットスイッチ (Limit switch)" },
@@ -714,6 +726,7 @@ export const questions: Question[] = [
     section: "jitsugi",
     questionJa:
       "シーケンスプログラムの説明の組み合わせとして正しいものを、選択肢Ａ～Ｄの中から一つ選びなさい。\na) ラダー回路でX1とX2が直列（AND回路）\nb) ラダー回路でX3とX4が並列（OR回路）",
+    imagePath: "images/q39_ladder.png",
     correctAnswer: "C",
     options: [
       { key: "A", text: "a) X1とX2が両方OFFした条件でY10がON / b) X3かX4どちらかOFFした条件でY20がON" },
@@ -734,6 +747,7 @@ export const questions: Question[] = [
     section: "jitsugi",
     questionJa:
       "下の回路図のタイムチャートとして正しいものを、選択肢Ａ～Ｄの中から一つ選びなさい。\n回路: PB1(N.O.)とPB2(N.C.)が直列、RAリレー、L1ランプ",
+    imagePath: "images/q40_circuit_timechart.png",
     correctAnswer: "B",
     options: [
       { key: "A", text: "PB1 ON→RAがON、その後PB2 OFFでもRAとL1が継続 (Kurang tepat)" },
