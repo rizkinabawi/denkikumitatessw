@@ -1,0 +1,18 @@
+# Replit & agent internals
+.agents/
+.local/
+.replit
+replit.nix
+.upm/
+
+# Other artifacts (not deployed)
+artifacts/api-server/
+artifacts/mockup-sandbox/
+artifacts/*/node_modules/
+
+# Attached assets (PDF source, only images in public/ are needed)
+attached_assets/
+
+# Build caches
+node_modules/.cache/
+.cache/
