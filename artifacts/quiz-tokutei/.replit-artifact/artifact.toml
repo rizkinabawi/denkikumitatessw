@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Quiz Tokutei Ginou - Elektronik"
+version = "1.0.0"
+id = "artifacts/quiz-tokutei"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24838
+
+[services.development]
+run = "pnpm --filter @workspace/quiz-tokutei run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/quiz-tokutei", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/quiz-tokutei/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24838"
+BASE_PATH = "/"
